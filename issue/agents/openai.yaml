@@ -1,0 +1,6 @@
+interface:
+  display_name: "Implementação de issue"
+  short_description: "Revisa e implementa issues do GitHub ou Gitea"
+  default_prompt: "Use $issue para revisar e implementar uma issue do repositório indicado, com aprovação do plano antes da implementação."
+policy:
+  allow_implicit_invocation: false

@@ -1,0 +1,6 @@
+interface:
+  display_name: "Problema de competição"
+  short_description: "Cria problemas, editoriais, soluções e testes"
+  default_prompt: "Use $icpc-problem para transformar este esboço em um pacote de problema com enunciado, editorial, soluções e testes."
+policy:
+  allow_implicit_invocation: false

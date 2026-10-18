@@ -1,0 +1,6 @@
+interface:
+  display_name: "Sincronizar réplica GitHub"
+  short_description: "Reproduz releases locais em uma réplica do GitHub"
+  default_prompt: "Use $sync-github com os caminhos locais de origem e réplica para conferir as releases pendentes e sincronizá-las após minha confirmação, aplicando apenas as exclusões solicitadas."
+policy:
+  allow_implicit_invocation: false

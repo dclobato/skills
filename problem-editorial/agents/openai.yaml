@@ -1,0 +1,6 @@
+interface:
+  display_name: "Editorial de problema"
+  short_description: "Cria editoriais de programação a partir de PDFs"
+  default_prompt: "Use $problem-editorial para criar um editorial deste problema em PDF, usando o vídeo ou esboço fornecido quando houver."
+policy:
+  allow_implicit_invocation: true

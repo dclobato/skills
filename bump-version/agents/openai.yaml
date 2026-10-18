@@ -1,0 +1,6 @@
+interface:
+  display_name: "Preparar release NOCA"
+  short_description: "Prepara e valida versões e artefatos do NOCA"
+  default_prompt: "Use $bump-version para preparar a próxima release do NOCA, validar os artefatos e pedir confirmação antes de publicar."
+policy:
+  allow_implicit_invocation: false
