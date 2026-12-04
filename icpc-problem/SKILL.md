@@ -22,13 +22,13 @@ You should create five main artifacts on a separate directory named against the 
 * statement.md: a markdown file with the problem statement with the four core sections. You can use inline LaTeX syntax 
 for equations and math-language; see `./statement-sections.md` for how to organize the sections
 
-* editorial.md: an official explanation and solution guide. Before writing it, read the self-contained [editorial guide](editorial-guide.md) in this skill. See [editorial-sample.md](editorial-sample.md) for a small example of the required structure.
+* editorial.md: an official explanation and solution guide. See [editorial-sample.md](editorial-sample.md) for a small example of the required structure. When writing editorial, does not make direct reference do "solution.*" or "bad.*". Call them "efficient solution" and "naive/ingenous/inefficient solution".
 
 * solution.{py|cpp}: source code in Python 3.14 and C++ that solves the problem with the best complexity for time and/or space (e.g. O(n log n))
 
 * bad.{py|cpp}: source code in Python 3.14 and C++ that solves the problem but is implemented with a worse complexity than the best expected (e.g. O(n^2))
 
-* case-generator.py: source code in Python 3.14 for a source code generator that will be used as input for the solution. 
+* case-generator.py: source code in Python 3.14 or C++ for a source code generator that will be used as input for the solution. 
 Generator must produce, at least, 20 test cases unless user asks for a different number of test cases on statement 
 sketch. Each test cases must be numbered (01, 02, ...) and must have a .in file (tests/01.in) with the input that will be 
 read by solution.{py|c} via stdin, and a .out file (tests/01.out) with the expected output for that given input. Files 
@@ -50,8 +50,6 @@ input produces the expected output. Becareful to not provide the solution or giv
 style, without bullets or itens.
 
 ## Editorial model
-
-Follow the local [editorial guide](editorial-guide.md) for development, verification, section structure, and final review. The finalized `statement.md` is the primary source, and the output is `editorial.md` inside the problem directory. A PDF is not required. All editorial guidance and examples are included in this skill's directory.
 
 The package's implementations, generator, and tests remain required. Write all editorial prose and headings in the problem sketch's language. Use the first two generated cases as worked examples, identifying them as package test cases. Unlike `tests/explanation/01.txt` and `02.txt`, the editorial must explain the algorithm and may reveal the solution. Keep examples out of `statement.md` as required above.
 

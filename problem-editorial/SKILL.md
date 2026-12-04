@@ -1,11 +1,11 @@
 ---
 name: problem-editorial
 description: >-
-  Cria, completa ou melhora um editorial didático de programação competitiva
-  a partir de um enunciado em PDF, opcionalmente com vídeo, transcrição ou
-  esboço Markdown. Use para explicar algoritmo, prova de correção,
-  complexidade e exemplos de um problema existente. Não cria enunciados
-  novos nem pacotes completos de competição.
+  Cria um editorial didático de um problema de programação competitiva a
+  partir do enunciado em PDF, opcionalmente usando uma URL de vídeo do
+  YouTube ou um esboço de solução em Markdown. Use para escrever, completar
+  ou melhorar editoriais com algoritmo, prova, complexidade e exemplos.
+  Não cria enunciados novos nem pacotes de competição.
 ---
 
 # Editorial de problema
